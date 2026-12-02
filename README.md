@@ -7,7 +7,7 @@
 
 ![Typing SVG](./assets/typing.svg)
 
-<img src="assets/wave-top-20261201-1629.svg" width="100%" />
+<img src="assets/wave-top-20261202-2155.svg" width="100%" />
 
 ## 🖥️ Whoami
 
@@ -90,7 +90,7 @@ Python/  Go/  Node.js/  网关逆向/  审计数字化/
 
 </div>
 
-<img src="assets/wave-bottom-20261201-1629.svg" width="100%" />
+<img src="assets/wave-bottom-20261202-2155.svg" width="100%" />
 
 ---
 
